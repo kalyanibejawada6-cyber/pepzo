@@ -1,3 +1,28 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "software-engineer",
+      "description": "A person coding on a laptop in a modern office",
+      "imageUrl": "https://images.unsplash.com/photo-1555066932-e78dd8fb77bb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxjb2RpbmclMjBwcm9ncmFtbWVyfGVufDB8fHx8MTc2NzQxOTEyNnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "coding programmer"
+    },
+    {
+      "id": "product-manager",
+      "description": "A person leading a meeting and pointing at a whiteboard with charts",
+      "imageUrl": "https://images.unsplash.com/photo-1677506048892-edde55cf3277?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHx3aGl0ZWJvYXJkJTIwbWVldGluZ3xlbnwwfHx8fDE3Njc0MTkxMjZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "whiteboard meeting"
+    },
+    {
+      "id": "ux-designer",
+      "description": "A person sketching user interface wireframes on a tablet",
+      "imageUrl": "https://images.unsplash.com/photo-1663153203139-40c3caf54a79?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxkZXNpZ24lMjBpbnRlcmZhY2V8ZW58MHx8fHwxNzY3NDE5MTI2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "design interface"
+    },
+    {
+      "id": "dashboard-hero",
+      "description": "A professional working at a modern desk setup",
+      "imageUrl": "https://images.unsplash.com/photo-1666723043169-22e29545675c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxwcm9mZXNzaW9uYWwlMjB3b3Jrc3BhY2V8ZW58MHx8fHwxNzY3NDE5MTI2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "professional workspace"
+    }
+  ]
 }
